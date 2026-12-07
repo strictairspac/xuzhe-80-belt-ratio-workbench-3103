@@ -1,0 +1,14 @@
+{
+  "name": "trial-judgment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "试配工作台：双表转速读数等齐与空载试用判定的规则参考实现（零第三方依赖）",
+  "scripts": {
+    "test": "node --test test/judgment.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
